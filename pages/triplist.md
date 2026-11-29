@@ -81,7 +81,7 @@ if you still have doubts about how much a trip will cost you._
 | 23th - 24th Jan | Advanced <br> _Training_ | **Surveying Workshop @ Bungonia**  <br> _Want to learn how we survey and map out caves? Come join our workshop at Bungonia! Please BYO pencils, protractor, ruler, Grid paper_ | [Phil M](mailto:philm8544177@gmail.com) |
 | 30st - 31st Jan | Beginner  <br> _Weekend Trip_| **Wombeyan Caves** <br> _Departing Sydney on Friday night, ~3 hour drive from Sydney_ |  [Phil M](mailto:philm8544177@gmail.com) |
 | 6th - 21st Feb | Advanced - SRT Skills Required! <br> _Surveying Trip_ | **Mole Creek Caves**  <br> _Surveying Trip to Mole Creek, Tasmania. You will need to be very experienced with SRT, and have your own wetsuit to join this trip. Tassie caves are 9°C year round, and wet!_| [Phil M](mailto:philm8544177@gmail.com)  |
-| 20th - 21st Feb | Intermediate  - SRT Skills Required! <br> _Weekend Trip_ | **Wee Jasper Caves**  <br> _Departing Sydney on Friday night, ~4 hour drive from Sydney_| [Aaron J](mailto:usyd.suss+aaron@gmail.com)  |
+| 20th - 21st Feb | Intermediate  - SRT Skills Required! <br> _Weekend Trip_ | **Wee Jasper Caves**  <br> _Departing Sydney on Friday night, ~4 hour drive from Sydney_| Aaron J <br> [Please fill out this form to sign up](https://docs.google.com/forms/d/e/1FAIpQLSekM-chYNlXLMx_53xsb2lNqC7w4Efh3pERzIPMDRgx3sqKEg/viewform?usp=dialog)  |
 | Future | More Trips Incoming! | Watch this space for new trips being added... | TBD |
 
 <!--
