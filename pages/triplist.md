@@ -70,6 +70,7 @@ if you still have doubts about how much a trip will cost you._
 | 5th - 6th Dec | Everyone! <br> _Weekend Trip_ | **Christmas Party @ Bungonia** <br> Come enjoy a weekend of caving and socializing at our annual Christmas party! Please let us know if you have any dietary requirements. <br> _Departing Sydney on Friday night, ~2 hour drive from Sydney_| Please fill out this [Google Forms Link](https://forms.gle/QW42Bk1R3sjWHzgZ6) to sign up. <br> For any queries please email us at usyd.suss+XMAS@gmail.com. |
 | 12th - 13th Dec | Advanced - SRT Skills Required! <br> _Weekend Trip_| **Tuglow Cave** <br> _Departing Sydney on Friday night, ~4 hour drive from Sydney_  <br> You will need to be very experienced with SRT in order to join this trip. <br>  _Note: You will also need your own wetsuit and be able to swim - this is a wet cave!_   |  [Alex M](mailto:usyd.suss+alex@gmail.com)  |
 | 19th or 20th Dec |  Canyon <br> _Single Day Trip_ | **Canyoning Trip** <br> _Exact Canyon and Date TBD. You may need SRT kit and/or wetsuit, depending on Canyon_ |   [Phil M](mailto:philm8544177@gmail.com) |
+| 29th - 31st Dec | Advanced - _Surveying Trip_ | **Borenore Caves** <br> Surveying Trip to Borenore Caves, and New Years Eve fireworks at Orange! |  [Phil M](mailto:philm8544177@gmail.com) |
 
 
 
